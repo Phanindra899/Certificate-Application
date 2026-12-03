@@ -158,7 +158,7 @@ export const students = [
 
 {
   verificationId: "CITS6374",
-  studentName: "NIKHIL PALLA",
+  studentName: "Palla Nikhil",
   courseName: "AI&ML",
   category: "Internship",
   duration: "8 Weeks",
