@@ -155,6 +155,23 @@ export const students = [
       "Demonstrated strong dedication, technical skills, and a positive learning attitude throughout the internship. Successfully completed all assigned tasks with consistency and professionalism."
   },
 
+
+{
+  verificationId: "CITS6374",
+  studentName: "NIKHIL PALLA",
+  courseName: "AI&ML",
+  category: "Internship",
+  duration: "8 Weeks",
+  companyName: "CODTECH IT SOLUTIONS PRIVATE LIMITED",
+  certificateType: "Offer Letter",
+  status: "Verified",
+  startDate: "06 May 2026",
+  endDate: "01 July 2026",
+  verificationDate: "06 May 2026",
+  remarks: "Demonstrated strong dedication, technical skills, and a positive learning attitude throughout the internship. Successfully completed all assigned tasks with consistency and professionalism."
+},
+
+
   {
     verificationId: "CITS7364",
     studentName: "Yadiki Nitya Reddy",
